@@ -1,0 +1,37 @@
+# Python virtual env
+.venv/
+
+# IDE
+.idea/
+
+# Build outputs
+build/
+dist/
+*.spec
+
+# Runtime
+logs/
+screenshot/
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Model files (too large)
+*.pt
+*.onnx
+*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS junk
+__MACOSX/
+.DS_Store
+Thumbs.db
+
+# Env/config with secrets
+.env
+config.ini
